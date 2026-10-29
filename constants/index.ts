@@ -153,6 +153,7 @@ export type ProjectItem = {
   readonly link: string;
   readonly githubUrl: string;
   readonly liveDemoUrl?: string | null;
+  readonly websiteUrl?: string | null;
   readonly completedDate: string;
   readonly status: "Completed" | "AI Prototype" | "Live Experience";
   readonly technologies: readonly string[];
@@ -160,62 +161,75 @@ export type ProjectItem = {
 
 export const PROJECTS: readonly ProjectItem[] = [
   {
-    title: "Car Evaluation Classifier",
-    category: "Machine Learning & Classification",
+    title: "SatQuery AI",
+    category: "Geospatial AI & Multimodal Satellite Intelligence",
     description:
-      "A machine learning system that predicts vehicle acceptability using a Decision Tree classifier (Gini Index). Evaluates key attributes including safety ratings, maintenance cost, and passenger capacity with a verified 82% accuracy, visualized in Power BI.",
+      "An AI-powered remote-sensing intelligence platform enabling natural-language interaction with satellite imagery through vision-language modeling, RGB imagery, Sentinel-1 SAR, and Sentinel-2 multispectral data.",
+    image: "/projects/project-1.png",
+    link: "https://github.com/Afsar426/SATQUERY-2.0",
+    githubUrl: "https://github.com/Afsar426/SATQUERY-2.0",
+    liveDemoUrl: null,
+    completedDate: "2026",
+    status: "AI Prototype",
+    technologies: [
+      "Python",
+      "PyTorch",
+      "InternVL3",
+      "Qwen2",
+      "LoRA/PEFT",
+      "BigEarthNet-v2",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "Docker",
+    ],
+  },
+  {
+    title: "FinGuard AI",
+    category: "Financial Crime & Mule Account Intelligence",
+    description:
+      "An explainable financial crime detection platform that identifies suspicious transactions and potential mule accounts using machine learning, behavioral feature engineering, anomaly detection, and real-time investigation workflows.",
     image: "/projects/car-evaluation.png",
-    link: "https://github.com/Ayush-0915/Car-evaluation",
-    githubUrl: "https://github.com/Ayush-0915/Car-evaluation",
+    link: "https://github.com/Ayush-0915/FinGuard-AI",
+    githubUrl: "https://github.com/Ayush-0915/FinGuard-AI",
     liveDemoUrl: null,
     completedDate: "April 2026",
     status: "Completed",
     technologies: [
       "Python",
+      "LightGBM",
       "Scikit-learn",
-      "Decision Tree",
-      "Power BI",
+      "Isolation Forest",
+      "SHAP",
+      "FastAPI",
+      "WebSockets",
+      "PySide6",
+      "Supabase",
       "Pandas",
       "NumPy",
+      "Docker",
     ],
   },
   {
-    title: "Personal 3D Space Portfolio",
-    category: "Interactive 3D & Web Graphics",
+    title: "NEXUS Attend",
+    category: "AI-Powered Smart Attendance",
     description:
-      "A visually immersive personal portfolio web experience featuring interactive 3D celestial scenes, custom shaders, smooth entrance animations, and responsive layout to showcase technical AI/ML projects and credentials.",
-    image: "/projects/personal-3d-v2.png",
-    link: "https://github.com/Ayush-0915/Space-Portfolio",
-    githubUrl: "https://github.com/Ayush-0915/Space-Portfolio",
-    liveDemoUrl: "https://ayush-0915.github.io/Personal-3D-Portfolio/",
-    completedDate: "April 2026",
-    status: "Live Experience",
-    technologies: [
-      "Three.js",
-      "React",
-      "Next.js",
-      "Tailwind CSS",
-      "Framer Motion",
-      "WebGL",
-    ],
-  },
-  {
-    title: "Uber Trip Insights Dashboard",
-    category: "Operational Analytics & BI",
-    description:
-      "An interactive urban mobility analytics dashboard tracking ride demand spikes, peak travel windows, and regional dispatch hotspots for smarter operational decisions, fare pattern discovery, and fleet management.",
-    image: "/projects/uber.jpg",
-    link: "https://github.com/Ayush-0915/Uber-Data-Analysis",
-    githubUrl: "https://github.com/Ayush-0915/Uber-Data-Analysis",
-    liveDemoUrl: null,
-    completedDate: "January 2026",
+      "An intelligent attendance management platform combining facial recognition and voice recognition to automate student identification and attendance tracking while keeping teachers in control through a verification workflow.",
+    image: "/projects/nexus-attend.png",
+    link: "https://github.com/Ayush-0915/Nexus-Attend",
+    githubUrl: "https://github.com/Ayush-0915/Nexus-Attend",
+    liveDemoUrl: "https://nexus-attend.streamlit.app/",
+    websiteUrl: "https://nexus-attend-website.vercel.app/",
+    completedDate: "September 2026",
     status: "Completed",
     technologies: [
       "Python",
-      "Power BI",
-      "Pandas",
-      "Data Cleaning",
-      "Data Visualization",
+      "Streamlit",
+      "Dlib",
+      "Scikit-learn",
+      "Resemblyzer",
+      "Librosa",
+      "Supabase",
     ],
   },
   {

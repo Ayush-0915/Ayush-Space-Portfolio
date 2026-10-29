@@ -87,6 +87,7 @@ export interface ProjectEntry {
   verifiedMetrics: ProjectMetrics;
   githubUrl: string | null;
   liveDemoUrl: string | null;
+  websiteUrl?: string | null;
 }
 
 export interface CertificateEntry {

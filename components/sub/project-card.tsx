@@ -36,6 +36,7 @@ export const ProjectCard = ({
   const image = project?.image ?? src ?? "/projects/project-1.png";
   const githubUrl = project?.githubUrl ?? project?.link ?? fallbackLink ?? "#";
   const liveDemoUrl = project?.liveDemoUrl ?? null;
+  const websiteUrl = project?.websiteUrl ?? null;
   const completedDate = project?.completedDate ?? "2025–2026";
   const status = project?.status ?? "Completed";
   const technologies = project?.technologies ?? ["Python", "Machine Learning"];
@@ -143,7 +144,7 @@ export const ProjectCard = ({
           RIGHT COLUMN — Project Metadata (Desktop / Tablet column: ~120-150px)
           ========================================================================= */}
       <div className="hidden md:flex md:w-[130px] lg:w-[145px] xl:w-[150px] shrink-0 flex-col justify-between border-l border-white/10 pl-4 lg:pl-5 gap-3">
-        {/* Top Actions: GitHub & Optional Live Demo */}
+        {/* Top Actions: GitHub, website, and optional live demo */}
         <div className="flex flex-col gap-2">
           {/* GitHub Repository Link */}
           <a
@@ -177,6 +178,19 @@ export const ProjectCard = ({
                 <span>Live Demo</span>
               </span>
               <ArrowTopRightOnSquareIcon className="h-3.5 w-3.5 text-cyan-400 transition-transform duration-200 group-hover/demo:translate-x-0.5 group-hover/demo:-translate-y-0.5 motion-reduce:group-hover/demo:translate-x-0 shrink-0" />
+            </a>
+          )}
+
+          {websiteUrl && (
+            <a
+              href={websiteUrl}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="group/site inline-flex w-full items-center justify-between rounded-lg border border-cyan-500/30 bg-cyan-950/30 px-3 py-2 text-xs font-semibold text-cyan-200 transition-all duration-200 hover:border-cyan-400 hover:bg-cyan-950/50 hover:text-white active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
+              aria-label={`View ${title} website`}
+            >
+              <span>Website</span>
+              <ArrowTopRightOnSquareIcon className="h-3.5 w-3.5 text-cyan-400 transition-transform duration-200 group-hover/site:translate-x-0.5 group-hover/site:-translate-y-0.5 motion-reduce:group-hover/site:translate-x-0 shrink-0" />
             </a>
           )}
         </div>
@@ -215,6 +229,18 @@ export const ProjectCard = ({
             >
               <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" />
               <span>Demo</span>
+              <ArrowTopRightOnSquareIcon className="h-3 w-3" />
+            </a>
+          )}
+          {websiteUrl && (
+            <a
+              href={websiteUrl}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="inline-flex items-center gap-1 rounded-lg border border-cyan-500/30 bg-cyan-950/30 px-2.5 py-1.5 text-xs font-semibold text-cyan-200 hover:border-cyan-400 hover:text-white"
+              aria-label={`View ${title} website`}
+            >
+              <span>Website</span>
               <ArrowTopRightOnSquareIcon className="h-3 w-3" />
             </a>
           )}

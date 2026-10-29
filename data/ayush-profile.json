@@ -96,20 +96,44 @@
   },
   "projects": [
     {
-      "id": "car-evaluation",
-      "title": "Car Evaluation Using Decision Tree Classifier",
-      "category": "Machine Learning & Classification",
-      "summary": "A machine learning system that predicts vehicle acceptability using a Decision Tree classifier, analyzed and visualized through Power BI.",
-      "problemSolved": "Automates the evaluation and classification of vehicle purchase suitability based on multiple attributes including safety ratings, buying price, maintenance cost, passenger capacity, luggage boot size, and door count.",
-      "technologies": ["Python", "Scikit-learn", "Decision Tree (Gini Index)", "Power BI", "Pandas", "NumPy"],
+      "id": "satquery-ai",
+      "title": "SatQuery AI – Multimodal Satellite Intelligence",
+      "category": "Geospatial AI & Computer Vision",
+      "summary": "An AI-powered remote-sensing intelligence platform enabling natural-language interaction with satellite imagery through vision-language modeling.",
+      "problemSolved": "Supports satellite image understanding and visual question answering across RGB, Sentinel-1 SAR, and Sentinel-2 multispectral data, with room for temporal change analysis and cross-modal interpretation.",
+      "technologies": ["Python", "PyTorch", "InternVL3", "Qwen2", "LoRA/PEFT", "BigEarthNet-v2", "FastAPI", "React", "TypeScript", "Docker"],
       "verifiedMetrics": {
-        "accuracy": "82%",
-        "precision": "86%",
-        "recall": "85%",
-        "keyFinding": "Identified vehicle safety rating as the single most critical predictive feature in car acceptability."
+        "keyFeature": "Combines vision-language modeling with remote-sensing adaptation for multimodal satellite image understanding."
       },
-      "githubUrl": "https://github.com/Ayush-0915/Car-evaluation",
+      "githubUrl": "https://github.com/Afsar426/SATQUERY-2.0",
       "liveDemoUrl": null
+    },
+    {
+      "id": "finguard-ai",
+      "title": "FinGuard AI",
+      "category": "Financial Crime & Mule Account Intelligence",
+      "summary": "An explainable financial crime detection platform that identifies suspicious transactions and potential mule accounts using machine learning, behavioral feature engineering, anomaly detection, and real-time investigation workflows.",
+      "problemSolved": "Helps financial investigators identify and prioritize potentially suspicious activity through predictive risk scoring, anomaly detection, transaction behavior analysis, and explainable investigation records.",
+      "technologies": ["Python", "LightGBM", "Scikit-learn", "Isolation Forest", "SHAP", "FastAPI", "WebSockets", "Supabase", "PySide6", "Pandas", "NumPy", "Docker"],
+      "verifiedMetrics": {
+        "keyFeature": "Combines supervised risk classification, anomaly detection, behavioral feature engineering, and SHAP explanations for investigator-focused financial intelligence."
+      },
+      "githubUrl": "https://github.com/Ayush-0915/FinGuard-AI",
+      "liveDemoUrl": null
+    },
+    {
+      "id": "nexus-attend",
+      "title": "NEXUS Attend",
+      "category": "AI-Powered Smart Attendance",
+      "summary": "An intelligent attendance management platform combining facial recognition and voice recognition to automate student identification and attendance tracking.",
+      "problemSolved": "Streamlines classroom attendance while keeping teachers in control through a review and verification workflow.",
+      "technologies": ["Python", "Streamlit", "Dlib", "Scikit-learn", "Resemblyzer", "Librosa", "Supabase"],
+      "verifiedMetrics": {
+        "keyFeature": "Supports facial and voice-based identification with teacher review and cloud-backed attendance records."
+      },
+      "githubUrl": "https://github.com/Ayush-0915/Nexus-Attend",
+      "liveDemoUrl": "https://nexus-attend.streamlit.app/",
+      "websiteUrl": "https://nexus-attend-website.vercel.app/"
     },
     {
       "id": "shifra-assistant",
@@ -136,32 +160,6 @@
       },
       "githubUrl": "https://github.com/Ayush-0915/Netflix-Data-Analysis",
       "liveDemoUrl": null
-    },
-    {
-      "id": "uber-trip-insights",
-      "title": "Uber Trip Insights Dashboard",
-      "category": "Business Intelligence & Operational Analytics",
-      "summary": "An interactive operational dashboard tracking urban ride-hailing demand patterns, peak travel hours, and fare variations.",
-      "problemSolved": "Enables data-driven visibility into ride frequency, peak demand windows during morning and evening rush hours, and regional dispatch hotspots for fleet management.",
-      "technologies": ["Python", "Power BI", "Pandas", "Data Cleaning"],
-      "verifiedMetrics": {
-        "keyFeature": "Identified peak commute times and location clusters to highlight operational efficiency opportunities."
-      },
-      "githubUrl": "https://github.com/Ayush-0915/Uber-Data-Analysis",
-      "liveDemoUrl": null
-    },
-    {
-      "id": "personal-3d-portfolio",
-      "title": "Personal 3D Portfolio",
-      "category": "Web Development & 3D Interactive Graphics",
-      "summary": "An immersive 3D personal portfolio featuring interactive 3D elements, animations, and clean presentation of projects.",
-      "problemSolved": "Creates a modern, engaging personal brand presence demonstrating front-end presentation capabilities alongside technical AI/ML work.",
-      "technologies": ["Three.js", "React", "JavaScript", "HTML5", "CSS3", "GitHub Pages"],
-      "verifiedMetrics": {
-        "deployment": "Live on GitHub Pages with interactive 3D scenes."
-      },
-      "githubUrl": "https://github.com/Ayush-0915",
-      "liveDemoUrl": "https://ayush-0915.github.io/Personal-3D-Portfolio/"
     },
     {
       "id": "tips-data-analysis",
