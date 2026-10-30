@@ -165,7 +165,7 @@ export const PROJECTS: readonly ProjectItem[] = [
     category: "Geospatial AI & Multimodal Satellite Intelligence",
     description:
       "An AI-powered remote-sensing intelligence platform enabling natural-language interaction with satellite imagery through vision-language modeling, RGB imagery, Sentinel-1 SAR, and Sentinel-2 multispectral data.",
-    image: "/projects/project-1.png",
+    image: "/projects/satquery-ai.png",
     link: "https://github.com/Afsar426/SATQUERY-2.0",
     githubUrl: "https://github.com/Afsar426/SATQUERY-2.0",
     liveDemoUrl: null,
@@ -189,7 +189,7 @@ export const PROJECTS: readonly ProjectItem[] = [
     category: "Financial Crime & Mule Account Intelligence",
     description:
       "An explainable financial crime detection platform that identifies suspicious transactions and potential mule accounts using machine learning, behavioral feature engineering, anomaly detection, and real-time investigation workflows.",
-    image: "/projects/car-evaluation.png",
+    image: "/projects/finguard-ai.png",
     link: "https://github.com/Ayush-0915/FinGuard-AI",
     githubUrl: "https://github.com/Ayush-0915/FinGuard-AI",
     liveDemoUrl: null,
