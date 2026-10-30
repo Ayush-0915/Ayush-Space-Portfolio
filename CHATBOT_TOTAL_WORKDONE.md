@@ -1032,5 +1032,91 @@ Completely replaced the previous generic planetary CSS graphic with a bespoke, v
 | **Visual Hierarchy & Contrast** | **VERIFIED** | Crisp contrast, proportional line heights, responsive scaling, and preserved dark-space purple/cyan aesthetic. |
 | **Git Hygiene** (`git check-ignore .env.local`) | **PASSED** | Credentials remain git-ignored; zero secrets committed; no unstaged commits pushed. |
 
+---
+
+## 21. About Me Section Redesign — Premium AI/ML Engineer Glassmorphism Architecture (2026-10-15)
+
+### 1. Executive Summary & Design Implementation
+- **Objective**: Redesign the About Me section ([components/main/about.tsx](file:///c:/Users/ayush/Desktop/Private/Space-Portfolio/components/main/about.tsx)) to eliminate unused space and elevate visual hierarchy, creating a personal, polished, technically credible presentation for an AI/ML engineer.
+- **Desktop Two-Column Architecture (`lg:grid-cols-12`)**:
+  1. **Left Column — Personal Introduction (`lg:col-span-7`, ~58% width)**:
+     - Preserved the `"About Me"` pill eyebrow badge with Sparkles icon and purple/cyan glow.
+     - Upgraded heading to bold Space Grotesk (`font-heading font-bold text-3xl sm:text-4xl lg:text-5xl`) with gradient accent: `"Who am I?"`.
+     - Natural, credible first-person biography grounded in verified facts (Sage University Indore B.Tech in AI & ML, ML pipelines, predictive modeling, applied computer vision, national hackathons, and real-world value). Zero invented achievements or ungrounded claims.
+     - Added a dedicated **Core Specializations** badge group (`Machine Learning`, `Predictive Modeling`, `Computer Vision`, `Data Analysis & EDA`, `Python & PyTorch`, `FastAPI & Architecture`) with interactive hover states.
+     - Encased in a refined translucent glassmorphism panel (`rounded-2xl border border-purple-500/20 bg-[#0a0520]/75 backdrop-blur-md shadow-[0_4px_30px_rgba(112,66,248,0.08)]`).
+  2. **Right Column — Technical Profile (`lg:col-span-5`, ~42% width)**:
+     - Created 3 compact visual focus cards with custom Heroicons, monospace focus tags, and clean descriptive narratives:
+       - **AI & Machine Learning** (`CpuChipIcon`, cyan glow accent): Model development, predictive modeling, and ML pipelines. Supervised classifiers, regression models, and feature engineering workflows.
+       - **Applied Engineering** (`ChartBarIcon`, purple glow accent): Computer vision, data analysis, and software systems. Exploratory data analysis, interactive dashboards, and RESTful service integration.
+       - **Research & Hackathons** (`BeakerIcon`, indigo glow accent): Practical experimentation and collaborative problem-solving. Rapid prototyping and cross-functional collaboration validated through competitive national platforms including SIH and AGNITIA '26.
+- **Visual Styling & Typography**:
+  - Headings in Space Grotesk (`font-heading`).
+  - Narrative body text in Inter (`font-sans text-[15px] sm:text-base leading-[1.75] text-gray-300/90`).
+  - Technical eyebrow badges, category pills, and focus subtitles in JetBrains Mono (`font-mono text-xs`).
+  - Restrained glassmorphic backdrops (`bg-[#0a0520]/75` and `bg-[#09051d]/75`) with subtle border highlights and soft ambient blur without visual noise.
+- **Responsive & Motion Behavior**:
+  - **Desktop (`lg` / `xl`)**: Two balanced columns with matching vertical rhythm.
+  - **Tablet (`md`)**: Clean vertical flow with generous spacing and zero horizontal overflow.
+  - **Mobile (`< md`)**: Stacks the personal introduction card on top, followed by the three technical focus cards.
+  - **Reduced Motion**: Full `useReducedMotion()` support, replacing translation animations with instant fades and disabling hover transforms when `prefers-reduced-motion` is active.
+
+### 2. Files Modified
+1. `components/main/about.tsx`: Complete redesign featuring the two-column glassmorphism layout, verified biography, core specialization tags, and 3 technical profile cards.
+2. `CHATBOT_TOTAL_WORKDONE.md`: Appended Section 21.
+
+### 3. Verification & Validation Results
+| Check / Command | Result | Details |
+| :--- | :---: | :--- |
+| **TypeScript Validation** (`npx tsc --noEmit`) | **PASSED** | 0 type errors across all files. |
+| **ESLint Validation** (`npm run lint`) | **PASSED** | 0 warnings or errors. |
+| **Production Build** (`npm run build`) | **PASSED** | Next.js Turbopack compiled successfully in 3.3s; all 9 static routes generated. |
+| **About Section Probe (28 Checks)** | **PASSED** | Verified presence of `id="about-me"`, "Who am I?", all biography sentences, Sage University Indore, 6 specialization tags, all 3 technical cards, and typography classes (`font-heading`, `font-sans`, `font-mono`). |
+| **Responsive & Motion Compliance** | **VERIFIED** | Verified `lg:grid-cols-12`, `lg:col-span-7`, `lg:col-span-5`, and `motion-reduce:*` classes. |
+| **Git Hygiene** (`git check-ignore .env.local`) | **PASSED** | Credentials remain git-ignored; zero secrets committed; no unstaged commits pushed. |
+
+---
+
+## 22. README.md Complete Redesign & Real Hero Screenshot Capture (2026-10-15)
+
+### 1. Executive Summary & Documentation Architecture
+- **Objective**: Completely overhaul `README.md` to reflect the actual production website, its current visual aesthetic, implemented features, verified project links, and full technology stack without any fabricated claims.
+- **Hero Section Real Visual Capture**:
+  - Captured an authentic, high-resolution desktop screenshot of the live application (`1440x900`) using Chrome DevTools Protocol (CDP) and headless browser automation with full client hydration and Framer Motion animation stabilization.
+  - Stored at [public/images/portfolio-hero.png](file:///c:/Users/ayush/Desktop/Private/Space-Portfolio/public/images/portfolio-hero.png) (715 KB PNG) featuring the full hero layout: fixed glassmorphism navbar, availability beacon, primary and secondary CTAs, verified core focus tags, blackhole cosmic backdrop, particle starfield, and the complete Nexus Core AI orbital visualization with HUD telemetry and interactive tech chips.
+  - Embedded near the top of `README.md` with descriptive alt text and relative GitHub markdown path.
+- **Documentation Sections Implemented**:
+  1. **Visual Header & Status**: Project title (*Ayush Singh — Space Portfolio*), live Vercel badge (`https://ayush-space-portfolio.vercel.app`), GitHub repository badge, and compact tech shield pills (Next.js 16, React 19, TypeScript, Tailwind CSS, Three.js, Framer Motion, Groq SDK, Vercel).
+  2. **Table of Contents**: 11 clickable anchors directly matched to sanitized GitHub header slugs.
+  3. **About the Project**: Grounded introduction describing Ayush Singh's focus in AI/ML, machine learning pipelines, predictive modeling, applied computer vision, Sage University B.Tech, national hackathons, and the interactive Nexus AI chatbot.
+  4. **Key Features**: Detailed documentation for the celestial hero section, Nexus Core visualization, two-column About Me layout, responsive horizontal project cards, Nexus AI agent, art-directed three-font typography system, and accessibility (`prefers-reduced-motion`).
+  5. **Featured Projects**: Verified structured table documenting Car Evaluation Decision Tree, Personal 3D Space Portfolio, Uber Trip Insights Dashboard, Tips Data Analysis & Modeling, Shifra 2.0 AI Assistant (Prototype), and Netflix Data Analysis Dashboard.
+  6. **Work Experience & Hackathons**: Detailed documentation of AGNITIA '26 (5th Place, Air Kavach) and Smart India Hackathon 2026 (SatQuery AI, ISRO Problem ID SIH26167).
+  7. **Technology Stack Table**: Comprehensive matrix classifying framework, language, UI, 3D, animation, AI engine, database, email, and deployment.
+  8. **Nexus AI Architecture**: Clean Mermaid flowchart illustrating the client-server pipeline: User -> `NexusChatWindow` -> Next.js Edge API -> Rate Limiter -> `data/ayush-profile.json` Knowledge Base -> Groq (`llama-3.3-70b-versatile`) -> SSE Streaming -> UI + Supabase logs.
+  9. **Repository Structure**: Clean, annotated directory layout showing `app/`, `components/`, `constants/`, `data/`, `lib/`, and `public/`.
+  10. **Getting Started & Local Development**: Tested, executable instructions for cloning, installing, running `npm run dev`, building with `npm run build`, and validating with `npm run lint` and `npx tsc --noEmit`.
+  11. **Environment Configuration**: Explicitly outlines optional credentials for Groq, Supabase, and SMTP with clear security warnings to never commit secrets.
+  12. **Professional Links & Contact**: Direct verified links for Live Portfolio, GitHub, LinkedIn, Instagram, WhatsApp, Email, and resume PDF.
+  13. **License**: MIT License indicator.
+
+### 2. Files Modified & Created
+1. `public/images/portfolio-hero.png` *(NEW)*: Authentic 1440x900 desktop screenshot of the live hero section.
+2. `README.md`: Complete redesign with modern badges, TOC, hero screenshot, architecture diagram, verified project table, and setup guide.
+3. `CHATBOT_TOTAL_WORKDONE.md`: Appended Section 22.
+
+### 3. Verification & Validation Results
+| Check / Command | Result | Details |
+| :--- | :---: | :--- |
+| **Image Asset Verification** | **PASSED** | `public/images/portfolio-hero.png` exists on disk (715 KB, 1440x900 resolution). |
+| **Anchor Link Slug Match** | **PASSED** | All 11 Table of Contents links match exact header slugs with 0 warnings. |
+| **Token Verification** (`verify-readme.js`) | **PASSED** | Verified presence of all 22 critical tokens and links. |
+| **TypeScript Validation** (`npx tsc --noEmit`) | **PASSED** | 0 type errors across all files. |
+| **ESLint Validation** (`npm run lint`) | **PASSED** | 0 warnings or errors. |
+| **Production Build** (`npm run build`) | **PASSED** | Next.js Turbopack compiled successfully in 3.1s; all 9 static routes generated. |
+| **Git Hygiene** (`git check-ignore .env.local`) | **PASSED** | Credentials remain git-ignored; zero secrets committed; no unstaged commits pushed. |
+
+
+
 
 
