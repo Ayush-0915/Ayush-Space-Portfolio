@@ -6,9 +6,9 @@ import {
   ArrowDownTrayIcon,
 } from "@heroicons/react/24/solid";
 import { motion, useReducedMotion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 
-import { NexusCoreVisual } from "@/components/sub/nexus-core-visual";
 import {
   slideInFromLeft,
   slideInFromRight,
@@ -136,12 +136,26 @@ export const HeroContent = () => {
         </motion.div>
       </div>
 
-      {/* Right Column: Gen-Z Nexus Core AI Universe Visualization */}
+      {/* Right Column: Technology orbit */}
       <motion.div
         variants={rightVariant(0.7)}
         className="relative flex w-full min-w-0 items-center justify-center py-2 lg:py-0"
       >
-        <NexusCoreVisual />
+        <div className="relative mx-auto flex aspect-square w-full max-w-[340px] flex-shrink-0 items-center justify-center sm:max-w-[420px] md:max-w-[480px] lg:max-w-[580px] xl:max-w-[640px]">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-[14%] rounded-full bg-gradient-to-br from-purple-500/20 via-cyan-400/10 to-transparent blur-3xl"
+          />
+          <Image
+            src="/hero-bg.svg"
+            alt="Technology icons arranged in orbital rings"
+            fill
+            priority
+            sizes="(max-width: 640px) 90vw, (max-width: 1024px) 55vw, 600px"
+            unoptimized
+            className="object-contain"
+          />
+        </div>
       </motion.div>
     </motion.div>
   );

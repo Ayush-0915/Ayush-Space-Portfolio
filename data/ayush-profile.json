@@ -136,42 +136,16 @@
       "websiteUrl": "https://nexus-attend-website.vercel.app/"
     },
     {
-      "id": "shifra-assistant",
-      "title": "Shifra 2.0 – Basic Voice Assistant",
-      "category": "Conversational AI & Speech Processing",
-      "summary": "An intelligent voice assistant that listens to verbal user commands and replies with contextual AI-generated speech.",
-      "problemSolved": "Provides hands-free voice assistance for desktop users by combining speech-to-text recognition, intelligent reasoning via generative AI, and text-to-speech output.",
-      "technologies": ["Python", "Google Gemini API", "Speech-to-Text (STT)", "Text-to-Speech (TTS)", "SpeechRecognition"],
+      "id": "air-kavach",
+      "title": "AIR KAVACH",
+      "category": "AI & Geospatial Intelligence",
+      "summary": "An AI-powered environmental intelligence platform that detects unusual air pollution events and investigates potential sources using anomaly detection, air-quality monitoring, geospatial intelligence, and meteorological analysis.",
+      "problemSolved": "Analyzes PM2.5 and PM10 measurements to identify abnormal pollution patterns, then uses geographical and wind-related evidence to screen potential pollution sources.",
+      "technologies": ["Python", "Machine Learning", "Scikit-learn", "Isolation Forest", "FastAPI", "React.js", "Pandas", "NumPy", "Geospatial Intelligence"],
       "verifiedMetrics": {
-        "keyFeature": "Integrated Google Gemini API for accurate, context-aware reasoning and smooth dialogue turn-taking."
+        "keyFeature": "Combines past-only Isolation Forest anomaly scoring with meteorological wind alignment and geospatial facility screening to create auditable investigation dossiers."
       },
-      "githubUrl": "https://github.com/Ayush-0915/Shifra-2.O",
-      "liveDemoUrl": null
-    },
-    {
-      "id": "netflix-data-analysis",
-      "title": "Netflix Data Analysis Dashboard",
-      "category": "Exploratory Data Analysis & Business Intelligence",
-      "summary": "An exploratory data analysis project and interactive Power BI dashboard uncovering content catalog dynamics across Netflix movies and TV shows.",
-      "problemSolved": "Analyzes the growth and composition of Netflix's content catalog, illustrating trends in genre evolution, release year patterns, age ratings, and geographical production distribution.",
-      "technologies": ["Python", "Pandas", "Matplotlib", "Seaborn", "Power BI"],
-      "verifiedMetrics": {
-        "keyInsight": "Mapped release trajectory and content concentration across global regional markets to evaluate streaming strategy."
-      },
-      "githubUrl": "https://github.com/Ayush-0915/Netflix-Data-Analysis",
-      "liveDemoUrl": null
-    },
-    {
-      "id": "tips-data-analysis",
-      "title": "Tips Data Analysis",
-      "category": "Exploratory Data Analysis & Statistical Modeling",
-      "summary": "End-to-end exploratory data analysis investigating tipping behavior in hospitality environments.",
-      "problemSolved": "Uncovers behavioral correlations between tipping percentage and variables such as total bill amount, party size, dining time (lunch vs. dinner), and day of the week.",
-      "technologies": ["Python", "Pandas", "Seaborn", "Matplotlib", "EDA"],
-      "verifiedMetrics": {
-        "keyInsight": "Evaluated tip proportions across dining group size and meal period to derive practical hospitality business insights."
-      },
-      "githubUrl": "https://github.com/Ayush-0915/Tips-Data-Analysis",
+      "githubUrl": "https://github.com/Ayush-0915/AIR-KAVACH",
       "liveDemoUrl": null
     }
   ],

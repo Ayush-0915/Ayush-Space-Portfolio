@@ -109,10 +109,7 @@ All projects below reflect real, verified repositories and implementations:
 | **SatQuery AI** | Geospatial AI & Multimodal Satellite Intelligence | Python, PyTorch, InternVL3, Qwen2, LoRA/PEFT, BigEarthNet-v2, FastAPI, React, TypeScript, Docker | 2026 | [GitHub Repo](https://github.com/Afsar426/SATQUERY-2.0) |
 | **FinGuard AI** | Financial Crime & Mule Account Intelligence | Python, LightGBM, Scikit-learn, Isolation Forest, SHAP, FastAPI, Supabase, PySide6 | Apr 2026 | [GitHub Repo](https://github.com/Ayush-0915/FinGuard-AI) |
 | **NEXUS Attend** | AI-Powered Smart Attendance | Python, Streamlit, Dlib, Scikit-learn, Resemblyzer, Librosa, Supabase | Sep 2026 | [GitHub Repo](https://github.com/Ayush-0915/Nexus-Attend) · [Live Demo](https://nexus-attend.streamlit.app/) · [Website](https://nexus-attend-website.vercel.app/) |
-| **Tips Data Analysis & Modeling** | Statistical EDA & Analytics | Python, Pandas, Seaborn, Matplotlib, Statistics | Nov 2025 | [GitHub Repo](https://github.com/Ayush-0915/tips-data-analysis) |
-| **Shifra 2.0 AI Assistant** *(Prototype)* | Conversational AI & Speech | Python, SpeechRecognition, pyttsx3, Web Automation | Jul 2025 | [GitHub Repo](https://github.com/Ayush-0915/shifra2.0) |
-| **Netflix Data Analysis Dashboard** | Exploratory Data Analysis & BI | Power BI, Microsoft Excel, Data Visualization, DAX | Jun 2025 | [GitHub Repo](https://github.com/Ayush-0915/Netflix-Data-Analysis) |
-
+| **AIR KAVACH** | AI & Geospatial Intelligence | Python, Scikit-learn, Isolation Forest, FastAPI, React, Pandas, NumPy | Oct 2026 | [GitHub Repo](https://github.com/Ayush-0915/AIR-KAVACH) |
 ---
 
 ## Work Experience and Hackathons
@@ -195,7 +192,7 @@ Space-Portfolio/
 ├── components/
 │   ├── chat/                    # Nexus AI chat window, message list, & floating launcher
 │   ├── main/                    # Primary sections: Hero, About, Skills, Projects, Experience...
-│   └── sub/                     # Granular UI elements: NexusCoreVisual, ProjectCard, SkillText...
+│   └── sub/                     # Granular UI elements: HeroContent, ProjectCard, SkillText...
 ├── constants/
 │   └── index.ts                 # Authoritative data for projects, skills, and navigation
 ├── data/
