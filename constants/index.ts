@@ -150,7 +150,6 @@ export type ProjectItem = {
   readonly category: string;
   readonly description: string;
   readonly image: string;
-  readonly imageFit?: "cover" | "contain";
   readonly link: string;
   readonly githubUrl: string;
   readonly liveDemoUrl?: string | null;
@@ -261,8 +260,7 @@ export const PROJECTS: readonly ProjectItem[] = [
     category: "Artificial Intelligence / Machine Learning",
     description:
       "A full-stack wellness assessment that estimates a mental wellness score from sleep, screen time, physical activity, academic pressure, and stress. Interactive, data-driven insights support self-awareness; MindSync is informational, not a clinical diagnostic system.",
-    image: "/projects/mindsync-demo.png",
-    imageFit: "contain",
+    image: "/projects/mindsync-preview.png",
     link: "https://github.com/Ayush-0915/MindSync",
     githubUrl: "https://github.com/Ayush-0915/MindSync",
     liveDemoUrl: "https://mindsync-1-x180.onrender.com",

@@ -73,11 +73,7 @@ export const ProjectCard = ({
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 240px, 420px"
           unoptimized
-          className={`${
-            project?.imageFit === "contain"
-              ? "object-contain object-center"
-              : "object-cover object-top group-hover:scale-105 motion-reduce:group-hover:scale-100"
-          } transition-transform duration-500 ease-out`}
+          className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:group-hover:scale-100"
         />
         {/* Subtle overlay gradient vignette */}
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09051d]/75 via-transparent to-transparent opacity-70 transition-opacity duration-300 group-hover:opacity-30" />
