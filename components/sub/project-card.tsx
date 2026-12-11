@@ -37,7 +37,9 @@ export const ProjectCard = ({
   const githubUrl = project?.githubUrl ?? project?.link ?? fallbackLink ?? "#";
   const liveDemoUrl = project?.liveDemoUrl ?? null;
   const websiteUrl = project?.websiteUrl ?? null;
-  const completedDate = project?.completedDate ?? "2025–2026";
+  const completedDate = project
+    ? project.completedDate
+    : "2025–2026";
   const status = project?.status ?? "Completed";
   const technologies = project?.technologies ?? ["Python", "Machine Learning"];
 
@@ -71,7 +73,11 @@ export const ProjectCard = ({
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 240px, 420px"
           unoptimized
-          className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:group-hover:scale-100"
+          className={`${
+            project?.imageFit === "contain"
+              ? "object-contain object-center"
+              : "object-cover object-top group-hover:scale-105 motion-reduce:group-hover:scale-100"
+          } transition-transform duration-500 ease-out`}
         />
         {/* Subtle overlay gradient vignette */}
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09051d]/75 via-transparent to-transparent opacity-70 transition-opacity duration-300 group-hover:opacity-30" />
@@ -89,7 +95,7 @@ export const ProjectCard = ({
             </span>
             <span
               className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 font-sans text-[11px] font-medium ${
-                status === "Completed"
+                status === "Completed" || status === "Deployed"
                   ? "border-emerald-500/30 bg-emerald-950/40 text-emerald-300"
                   : status === "Live Experience"
                   ? "border-purple-500/30 bg-purple-950/40 text-purple-300"
@@ -98,7 +104,7 @@ export const ProjectCard = ({
             >
               <span
                 className={`h-1.5 w-1.5 rounded-full ${
-                  status === "Completed"
+                  status === "Completed" || status === "Deployed"
                     ? "bg-emerald-400"
                     : status === "Live Experience"
                     ? "bg-purple-400"
@@ -196,15 +202,17 @@ export const ProjectCard = ({
         </div>
 
         {/* Bottom: Completion Month & Year */}
-        <div className="flex flex-col gap-0.5 pt-2 border-t border-white/5">
-          <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-gray-400">
-            Completed
-          </span>
-          <span className="font-mono text-xs font-medium text-gray-300 flex items-center gap-1.5">
-            <CalendarDaysIcon className="h-3.5 w-3.5 text-purple-400 shrink-0" />
-            <span>{completedDate}</span>
-          </span>
-        </div>
+        {completedDate && (
+          <div className="flex flex-col gap-0.5 pt-2 border-t border-white/5">
+            <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-gray-400">
+              Completed
+            </span>
+            <span className="font-mono text-xs font-medium text-gray-300 flex items-center gap-1.5">
+              <CalendarDaysIcon className="h-3.5 w-3.5 text-purple-400 shrink-0" />
+              <span>{completedDate}</span>
+            </span>
+          </div>
+        )}
       </div>
 
       {/* =========================================================================
@@ -212,10 +220,12 @@ export const ProjectCard = ({
           ========================================================================= */}
       <div className="flex md:hidden items-center justify-between border-t border-white/10 pt-3.5 mt-1">
         {/* Left: Completion Date */}
-        <div className="flex items-center gap-1.5 font-mono text-xs text-gray-400">
-          <CalendarDaysIcon className="h-3.5 w-3.5 text-purple-400 shrink-0" />
-          <span>{completedDate}</span>
-        </div>
+        {completedDate && (
+          <div className="flex items-center gap-1.5 font-mono text-xs text-gray-400">
+            <CalendarDaysIcon className="h-3.5 w-3.5 text-purple-400 shrink-0" />
+            <span>{completedDate}</span>
+          </div>
+        )}
 
         {/* Right: Action Buttons */}
         <div className="flex items-center gap-2">
